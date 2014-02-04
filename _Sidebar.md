@@ -1,10 +1,14 @@
 * [[Getting Started]]
+
 * [[Dependency Management]]
+
 * [[Build Files]]
   * [[Targets]]
   * [[Dependencies]]
   * [[Plugins]]
+
 * [[Writing Plugins]]
+
 * [[Plugins]]
   * [[Java Plugin]]
   * [[Java TestNG Plugin]]
