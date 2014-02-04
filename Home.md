@@ -5,19 +5,21 @@ Savant is a fully functional build tool written in Java and Groovy that runs on 
 
 Here are the key documents you can use to start using Savant:
 
-* [Getting Started](https://github.com/inversoft/savant-core/wiki/Getting+Started)
-* [Build Files](https://github.com/inversoft/savant-core/wiki/Build+Files)
-* [Dependency Management](https://github.com/inversoft/savant-core/wiki/Dependency+Management)
-* [Build Files](https://github.com/inversoft/savant-core/wiki/Build+Files)
-* [Plugins](https://github.com/inversoft/savant-core/wiki/Plugins)
-* [Writing Plugins](https://github.com/inversoft/savant-core/wiki/Writing+Plugins)
-* [Java Plugin](https://github.com/inversoft/savant-java-plugin/wiki/Home)
-* [Java TestNG Plugin](https://github.com/inversoft/savant-java-testng-plugin/wiki/Home)
-* [Groovy Plugin](https://github.com/inversoft/savant-groovy-plugin/wiki/Home)
-* [Groovy TestNG Plugin](https://github.com/inversoft/savant-groovy-testng-plugin/wiki/Home)
-* [File Plugin](https://github.com/inversoft/savant-file-plugin/wiki/Home)
-* [Dependency Plugin](https://github.com/inversoft/savant-dependency-plugin/wiki/Home)
-* [Release Plugin](https://github.com/inversoft/savant-release-plugin/wiki/Home)
+* [[Getting Started]]
+* [[Dependency Management]]
+* [[Build Files]]
+  * [[Targets]]
+  * [[Dependencies]]
+  * [[Plugins]]
+* [[Writing Plugins]]
+* [[Plugins]]
+  * [[Java Plugin]]
+  * [[Java TestNG Plugin]]
+  * [[Groovy Plugin]]
+  * [[Groovy TestNG Plugin]]
+  * [[File Plugin]]
+  * [[Dependency Plugin]]
+  * [[Release Plugin]]
 
 # Additional resources:
 
