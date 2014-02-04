@@ -7,13 +7,13 @@
 
 * [[Writing Plugins]]
 * [[Plugins]]
-  * [[Java Plugin]]
-  * [[Java TestNG Plugin]]
-  * [[Groovy Plugin]]
-  * [[Groovy TestNG Plugin]]
-  * [[File Plugin]]
-  * [[Dependency Plugin]]
-  * [[Release Plugin]]
+  * [Java Plugin](https://github.com/inversoft/savant-java-plugin/wiki/Home)
+  * [Java TestNG Plugin](https://github.com/inversoft/savant-java-testng-plugin/wiki/Home)
+  * [Groovy Plugin](https://github.com/inversoft/savant-groovy-plugin/wiki/Home)
+  * [Groovy TestNG Plugin](https://github.com/inversoft/savant-groovy-testng-plugin/wiki/Home)
+  * [File Plugin](https://github.com/inversoft/savant-file-plugin/wiki/Home)
+  * [Dependency Plugin](https://github.com/inversoft/savant-dependency-plugin/wiki/Home)
+  * [Release Plugin](https://github.com/inversoft/savant-release-plugin/wiki/Home)
 
 ### Additional resources:
 
