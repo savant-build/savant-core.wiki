@@ -14,6 +14,6 @@
   * [[Dependency Plugin]]
   * [[Release Plugin]]
 
-# Additional resources:
+### Additional resources:
 
 * [Dependency Management Library](https://github.com/inversoft/savant-dependency-management/wiki/Home)
