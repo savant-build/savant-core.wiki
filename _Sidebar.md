@@ -4,7 +4,6 @@
   * [[Targets]]
   * [[Dependencies]]
   * [[Plugins]]
-
 * [[Writing Plugins]]
 * [[Plugins]]
   * [Java Plugin](https://github.com/inversoft/savant-java-plugin/wiki/Home)
