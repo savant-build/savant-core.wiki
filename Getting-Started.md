@@ -1,1 +1,23 @@
-Testing 123
+# Getting Started
+
+To get started using Savant, you need to first follow these steps:
+
+* Download the Savant bundle from http://savant.inversoft.org/savant-0.1.0.tar.gz
+* Extract this bundle somewhere on disk
+* Put the **bin** directory from the bundle in the your PATH
+* Download and install JDK 8 (Savant requires JDK 8 to run but you can compile with any JDK include JDK 1, 1.1, 1.2, 1.3, 4, 5, 6, 7 or 8)
+* Make sure the JDK 8 java executable is also in your PATH
+
+Now you should be able to invoke Savant like this:
+
+```
+$ sb
+```
+
+If you aren't in a project directory that contains a **build.savant** build file, you will get an error like this:
+
+```
+Build file [build.savant] is missing or not readable.
+```
+
+You can learn more about creating your project build files on the [[Build Files]] wiki page.
