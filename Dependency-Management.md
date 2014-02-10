@@ -17,7 +17,7 @@ At different stages of your project's build and run process, it might need diffe
 
 # Semantic Versioning
 
-Savant's dependency management system implements (Semantic Versioning)[http://semver.org]. Semantic Versioning is a specification that determines how projects must maintain binary compatibility. If you haven't read the Semantic Versioning specification, it is probably a good idea to start there.
+Savant's dependency management system implements [Semantic Versioning](http://semver.org). Semantic Versioning is a specification that determines how projects must maintain binary compatibility. If you haven't read the Semantic Versioning specification, it is probably a good idea to start there.
 
 Savant does deviate from the Semantic Versioning specification in one major way. Savant uses a version marker for integration builds. The marker is **-{integration}**. This marker is automatically handled by Savant. Although, if you have a dependency on a project that is an integration build, you'll need to add the marker to the dependency declaration.
 

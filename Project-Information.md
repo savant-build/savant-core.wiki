@@ -20,4 +20,4 @@ One of the most important details is that Savant requires that everything uses S
 
 You also need to specify a license for your project. All projects must specify  a license. This helps Savant determine if your project is in compliance with organizational requirements about software licensing.
 
-(Next, we'll add some targets to our build file)[[Targets]]
+[Next, we'll add some targets to our build file]([Targets])

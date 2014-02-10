@@ -1,6 +1,6 @@
 # Releasing a Project
 
-Releasing a project involves a number of steps, depending on the type of project and how the project is version controlled. For this example, we will assume that the project is a Java project and managed in Git. For this, we will use the (Release Git Plugin)[https://github.com/inversoft/savant-release-git-plugin/wiki/Home].
+Releasing a project involves a number of steps, depending on the type of project and how the project is version controlled. For this example, we will assume that the project is a Java project and managed in Git. For this, we will use the [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home).
 
 The steps required to release a Java/Git project are:
 
@@ -14,7 +14,7 @@ The steps required to release a Java/Git project are:
 8. Creates a tag whose name is the version being released (i.e. 1.0.8)
 9. Publishes the project's artifacts (publications) using the publishWorkflow of the project
 
-Luckily, the (Release Git Plugin)[https://github.com/inversoft/savant-release-git-plugin/wiki/Home] does most of the work. All you need to do is add a few things to your build file and you will be able to release projects quickly and easily.
+Luckily, the [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home) does most of the work. All you need to do is add a few things to your build file and you will be able to release projects quickly and easily.
 
 ## Publish Workflow
 
@@ -32,7 +32,7 @@ This workflow instructs Savant to publish the project's artifacts to the SubVers
 
 ## Release Git Plugin
 
-Next, include the (Release Git Plugin)[https://github.com/inversoft/savant-release-git-plugin/wiki/Home] in the build file:
+Next, include the [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home) in the build file:
 
 ```
 release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.1.0")
