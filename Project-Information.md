@@ -2,7 +2,7 @@ Savant build files must be placed at the root of the project and they should be 
 
 Let's start out by looking at a simple Savant build file that defines a project. Edit the file build.savant in your IDE or favorite text editor. Put this in your build file.
 
-```
+```groovy
 project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
 }
 ```
