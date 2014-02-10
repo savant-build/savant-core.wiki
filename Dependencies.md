@@ -82,7 +82,9 @@ dependencies {
 
 Savant uses a shorthand notation for declaring a project's dependencies (or plugins or any other artifact). The form of this notation is:
 
-```<group>:<project>:<version>```
+```
+<group>:<project>:<version>
+```
 
 This format implies that the artifact is a JAR file that ends with **.jar**.
 
