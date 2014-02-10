@@ -1,6 +1,6 @@
 Now, let's add some dependencies to the project
 
-```
+```groovy
 project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
   dependencies {
     group(type: "compile") {
@@ -12,7 +12,7 @@ project(group: "org.example", name: "my-project", version: "1.0", license: "Apac
 
 This defines a single compile-time dependency on the Commons Collections library version 3.1.0. This isn't enough information for Savant to download this dependency. You need to tell Savant where to download from. This is done using a workflow definition:
 
-```
+```groovy
 project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
   workflow {
     fetch {
@@ -36,7 +36,7 @@ This tells Savant to first check the local cache for dependencies. If they aren'
 
 You can simplify this build file like this:
 
-```
+```groovy
 project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
   workflow {
     standard()
@@ -69,7 +69,7 @@ Dependency groups are completely free-form. You can name them whatever you want,
 
 You can select which dependency groups are exported when a project is released. Non-exported dependency groups will not be know to other projects and are effectively hidden. This is a nice way to keep dependency graphs clean. You can define a dependency group as being non-exported like this:
 
-```
+```groovy
 dependencies {
   group(type: "test-compile", export: false) {
     dependency(id: "org.testng:testng:4.8.7")
