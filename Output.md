@@ -7,7 +7,7 @@ No matter where you are in Savant, you have access to the Output object. This ob
 
 All of these methods take the message as a String and an optional list of values that are used to fill out the message using **printf** syntax. For example:
 
-```
+```groovy
 output.info("some info %s", "message");
 // Prints "some info message"
 ```
