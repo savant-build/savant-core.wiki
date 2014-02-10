@@ -2,7 +2,7 @@ At this point, you should have a functional build file that might include target
 
 We'll assume that your project is a Java project and that you need to compile Java source files. To accomplish this task, we will include the Java plugin and assign it to a variable. This will look like this:
 
-```
+```groovy
 java = loadPlugin(id: "org.savantbuild.plugin:java:0.1.0")
 ```
 
@@ -10,7 +10,7 @@ This code has to be put after the project and workflow definition because Savant
 
 For the Java plugin, you need to define the version of the JDK to compile with (in case you have multiple JDKs installed or need to compile with a JDK besides JDK 8 which Savant requires to run).
 
-```
+```groovy
 java = loadPlugin(id: "org.savantbuild.plugin:java:0.1.0")
 java.settings.version = "1.7"
 ```
@@ -23,7 +23,7 @@ Finally, you need to create a special configuration file for the Java plugin tha
 
 Now that you have loaded and configured the Java plugin, you can update your targets to use it. Plugins are simple Java objects and the public methods define their features. The public fields are often used to configure the plugin. Here's the build file again with the Java plugin calls added:
 
-```
+```groovy
 project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
   workflow {
     standard()

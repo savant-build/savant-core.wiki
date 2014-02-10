@@ -21,7 +21,7 @@ project
 
 Next, we need to add a Savant build file to our plugin. This build file goes in the root directory and is named **build.savant**. Here are the contents of a typical Groovy plugin's build script:
 
-```
+```groovy
 project(group: "com.mycompany", name: "myplugin", version: "0.1.0", license: "Commercial") {
   workflow {
     standard()
@@ -84,7 +84,7 @@ target(name: "release", description: "Releases a full version of the project", d
 
 All plugins are simple Groovy classes (or they could be written in Java and it might be possible to write them in other JVM languages - honestly I haven't tried yet). Start by creating a simple Groovy class such as **src/main/groovy/com/mycompany/MyPlugin.groovy**. Add this code to the plugin class to start:
 
-```
+```groovy
 package com.mycompany
 
 class MyPlugin {
@@ -95,7 +95,7 @@ If you want to get some extra helper methods for your plugin, you can extend **o
 
 Your plugin class must have a constructor that takes the **Project** and **Output** objects like this:
 
-```
+```groovy
 package com.mycompany
 
 import org.savantbuild.plugin.groovy.BaseGroovyPlugin
@@ -111,7 +111,7 @@ class MyPlugin extends BaseGroovyPlugin {
 
 The simplest way to configure your plugin is by creating another Groovy class in your project and setting a field in the plugin class to a new instance. Let's make a configuration class that manages the file our plugin is going to write to and add it to our plugin. Create the file **src/main/groovy/com/mycomapny/MyPluginSettings.groovy** and add this code to it:
 
-```
+```groovy
 package com.mycompany
 
 import java.nio.file.Path
@@ -123,7 +123,7 @@ class MyPluginSettings {
 
 Now let's add the settings object to our plugin:
 
-```
+```groovy
 package com.mycompany
 
 import org.savantbuild.plugin.groovy.BaseGroovyPlugin
@@ -141,7 +141,7 @@ class MyPlugin extends BaseGroovyPlugin {
 
 Lastly, you can define any number of public methods on your plugin. Each plugin method should be a separate feature of the plugin. Let's add our plugin method for creating the file and outputting some text into it:
 
-```
+```groovy
 package com.mycompany
 
 import java.nio.file.Files
@@ -164,7 +164,7 @@ class MyPlugin extends BaseGroovyPlugin {
 
 Now we need to test our plugin. Create the Groovy class **src/test/groovy/com/mycompany/MyPluginTest.groovy**. Add this code to this class:
 
-```
+```groovy
 package com.mycompany
 
 import org.savantbuild.domain.Project
@@ -207,7 +207,7 @@ $ sb int
 
 Next, go to another project and add this code to its build.savant file:
 
-```
+```groovy
 myPlugin = loadPlugin("com.mycompany:myplugin:0.1.0-{integration}")
 ```
 

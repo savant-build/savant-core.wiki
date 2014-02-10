@@ -18,7 +18,7 @@ Luckily, the [Release Git Plugin](https://github.com/inversoft/savant-release-gi
 
 First, add the publish workflow. This is the process that Savant uses to publish the project's artifacts. Here's a sample publish workflow:
 
-```
+```groovy
 project(...) {
   publishWorkflow {
     subversion(repository: "http://svn.mycompany.com/savant-repository")
@@ -32,7 +32,7 @@ This workflow instructs Savant to publish the project's artifacts to the SubVers
 
 Next, include the [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home) in the build file:
 
-```
+```groovy
 release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.1.0")
 ```
 
@@ -40,7 +40,7 @@ release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.1.0")
 
 Finally, add a target to the build file that will run the release:
 
-```
+```groovy
 target(name: "release", description: "Releases a full version of the project", dependsOn: ["test"]) {
   release.release()
 }
