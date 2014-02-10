@@ -102,10 +102,10 @@ An example of two dependency declarations from the same project might be somethi
 
 These definitions might map to these URLs in a Savant repository:
 
-'''
+```
 http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/first-project-artifact-4.1.2.bin
 http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/second-project-artifact-4.1.2.jar
-'''
+```
 
 
 # Workflow Processes
