@@ -1,5 +1,3 @@
-# Savant Dependency Management
-
 At its core, Savant is a dependency management tool. The build system is built on top of this dependency management. If you aren't familiar with dependency management, the simple explanation is that any libraries or frameworks your project uses are its dependencies. Those libraries and frameworks might also have dependencies of their own. This collection of dependencies forms what is called a dependency graph. Savant is really good at managing dependency graphs and downloading and caching your project's dependencies.
 
 

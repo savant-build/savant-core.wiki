@@ -1,5 +1,3 @@
-# Build Targets
-
 Our Savant build file doesn't do anything yet, so let's add some targets.
 
 ```
@@ -53,3 +51,5 @@ One
 Two
 Three
 ```
+
+[Next, we'll cover generating output from the build file](Output)

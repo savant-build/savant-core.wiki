@@ -1,5 +1,3 @@
-# Releasing a Project
-
 Releasing a project involves a number of steps, depending on the type of project and how the project is version controlled. For this example, we will assume that the project is a Java project and managed in Git. For this, we will use the [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home).
 
 The steps required to release a Java/Git project are:

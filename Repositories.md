@@ -1,5 +1,3 @@
-# Repositories
-
 Savant's dependency management system uses repositories to download the artifacts a project depends on. These repositories are usually HTTP web servers.
 
 In most commercial environments, project's will use 2 different repositories:

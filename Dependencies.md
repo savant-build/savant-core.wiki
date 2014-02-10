@@ -1,5 +1,3 @@
-# Dependencies
-
 Now, let's add some dependencies to the project
 
 ```
@@ -123,3 +121,5 @@ There are 4 main workflow processes you can use from Savant. Each process has di
   * repository - (Required) The SubVersion repository URL to fetch from (i.e. http://foo.example.com/svn)
   * username - (Optional) The username to use when connecting to the SubVersion repository.
   * password - (Optional) The password to use when connecting to the SubVersion repository.
+
+[Next, we'll use some plugins in our build file](Plugins)

@@ -1,5 +1,3 @@
-# Savant Build
-
 This is the main documentation for the Savant Build system.
 
 Savant is a fully functional build tool written in Java and Groovy that runs on the Java 8 virtual machine. Build files are written in a Groovy DSL. Savant provides a complete dependency management system as well as support for plugins.
