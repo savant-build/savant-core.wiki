@@ -1,6 +1,6 @@
 Our Savant build file doesn't do anything yet, so let's add some targets.
 
-```
+```groovy
 project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
   ...
 }
@@ -24,7 +24,7 @@ This is a fairly common build file that includes targets to clean the project, c
 
 Target dependencies are an ordered list. This means that Savant will ensure that dependent targets are executed in the order they are defined in the build file. For example:
 
-```
+```groovy
 target(name: "one") {
   output.info("One")
 }
