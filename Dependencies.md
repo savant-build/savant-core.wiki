@@ -90,8 +90,10 @@ This format implies that the artifact is a JAR file that ends with **.jar**.
 
 Since Savant does not restrict projects from publishing multiple artifacts or the type of the artifact, there are a couple of extended formats as well:
 
-```<group>:<project>:<artifact>:<version>```
-```<group>:<project>:<artifact>:<version>:<type>```
+```
+<group>:<project>:<artifact>:<version>
+<group>:<project>:<artifact>:<version>:<type>
+```
 
 An example of two dependency declarations from the same project might be something like:
 
@@ -100,8 +102,8 @@ An example of two dependency declarations from the same project might be somethi
 
 These definitions might map to these URLs in a Savant repository:
 
-```http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/first-project-artifact-4.1.2.bin```
-```http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/second-project-artifact-4.1.2.jar```
+`http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/first-project-artifact-4.1.2.bin`
+`http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/second-project-artifact-4.1.2.jar`
 
 
 # Workflow Processes
