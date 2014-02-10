@@ -40,7 +40,7 @@ target(name: "three", dependsOn: ["one", "two"]) {
 
 If we run the build like this:
 
-```
+```shell
 $ sb three
 ```
 
