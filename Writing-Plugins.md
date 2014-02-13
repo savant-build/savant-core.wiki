@@ -82,12 +82,14 @@ target(name: "release", description: "Releases a full version of the project", d
 
 ## The Plugin Class
 
-All plugins are simple Groovy classes (or they could be written in Java and it might be possible to write them in other JVM languages - honestly I haven't tried yet). Start by creating a simple Groovy class such as **src/main/groovy/com/mycompany/MyPlugin.groovy**. Add this code to the plugin class to start:
+All plugins are simple Groovy classes (or they could be written in Java and it might be possible to write them in other JVM languages - honestly I haven't tried yet). Plugins must implement the marker interface **org.savantbuild.plugin.Plugin**. Start by creating a simple Groovy class such as **src/main/groovy/com/mycompany/MyPlugin.groovy**. Add this code to the plugin class to start:
 
 ```groovy
 package com.mycompany
 
-class MyPlugin {
+import org.savantbuild.plugin.Plugin
+
+class MyPlugin implements Plugin {
 }
 ```
 
