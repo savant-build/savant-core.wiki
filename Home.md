@@ -19,7 +19,7 @@ Here are the key documents you can use to start using Savant:
 * [[Getting Started]]
 * [[Dependency Management]]
   * [[Repositories]]
-* Build Files
+* Build Files ([[Full Example]])
   * [[Project Information]]
   * [[Targets]]
   * [[Output]]

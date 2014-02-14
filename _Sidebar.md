@@ -3,7 +3,7 @@
 * [[Getting Started]]
 * [[Dependency Management]]
   * [[Repositories]]
-* Build Files
+* Build Files ([[Full Example]])
   * [[Project Information]]
   * [[Targets]]
   * [[Output]]
