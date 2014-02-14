@@ -1,8 +1,6 @@
 This is the main documentation for the Savant Build system.
 
-# Pre-Release Notice
-
-**Please note that Savant is currently in a pre-release state. If you are expecting a build system with thousands of plugins, Savant is not it - YET.**
+**Pre-Release Notice**: Please note that Savant is currently in a pre-release state. If you are expecting a build system with thousands of plugins, Savant is not it - YET.
 
 
 # Overview
