@@ -1,8 +1,16 @@
 This is the main documentation for the Savant Build system.
 
+# Pre-Release Notice
+
+**Please note that Savant is currently in a pre-release state. If you are expecting a build system with thousands of plugins, Savant is not it - YET.**
+
+
+# Overview
+
 Savant is a fully functional build tool written in Java and Groovy that runs on the Java 8 virtual machine. Build files are written in a Groovy DSL. Savant provides a complete dependency management system as well as support for plugins.
 
 [Download version 0.1.0](http://savant.inversoft.org/savant-0.1.0.tar.gz)
+
 
 # Main Docs
 
@@ -33,3 +41,18 @@ Here are the key documents you can use to start using Savant:
 # Additional resources:
 
 * [Dependency Management Library](https://github.com/inversoft/savant-dependency-management/wiki/Home)
+
+
+# Bugs and Feature Suggestions
+
+Please submit all bugs and feature suggestions for Savant to the Github issue tracker of this project or using the issue tracker for the specific plugins listed above. Each plugin is a separate Github project, so just click on one of the links above to go to that project.
+
+
+# Mailing Lists
+
+Coming soon.
+
+
+# Training and Support
+
+Coming soon.
