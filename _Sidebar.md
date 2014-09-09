@@ -10,6 +10,7 @@
   * [[Failing the Build]]
   * [[Dependencies]]
   * [[Plugins]]
+  * [[Variables]]
 * Plugins
   * [Java Plugin](https://github.com/inversoft/savant-java-plugin/wiki/Home)
   * [Java TestNG Plugin](https://github.com/inversoft/savant-java-testng-plugin/wiki/Home)

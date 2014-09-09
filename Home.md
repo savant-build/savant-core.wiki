@@ -24,6 +24,7 @@ Here are the key documents you can use to start using Savant:
   * [[Failing the Build]]
   * [[Dependencies]]
   * [[Plugins]]
+  * [[Variables]]
 * [[Releasing]]
 * Plugins
   * [Java Plugin](https://github.com/inversoft/savant-java-plugin/wiki/Home)
