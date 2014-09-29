@@ -3,18 +3,18 @@ Here is an example build file for a typical Java project (this is based on the s
 ```groovy
 savantVersion = "0.1.0"
 
-project(group: "org.savantbuild", name: "savant-core", version: "0.1.0", license: "Apachev2") {
+project(group: "org.savantbuild", name: "savant-core", version: "0.1.0", licenses: ["ApacheV2_0"]) {
   workflow {
     standard()
   }
 
   dependencies {
-    group(type: "compile") {
+    group(name: "compile") {
       dependency(id: "org.codehaus.groovy:groovy:groovy-all:2.2.1:jar")
       dependency(id: "org.savantbuild:savant-dependency-management:${savantVersion}")
       dependency(id: "org.savantbuild:savant-utils:${savantVersion}")
     }
-    group(type: "test-compile", export: false) {
+    group(name: "test-compile", export: false) {
       dependency(id: "org.easymock:easymock:3.2")
       dependency(id: "org.testng:testng:6.8.7")
     }

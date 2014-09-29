@@ -18,7 +18,7 @@
   * [Groovy TestNG Plugin](https://github.com/inversoft/savant-groovy-testng-plugin/wiki/Home)
   * [File Plugin](https://github.com/inversoft/savant-file-plugin/wiki/Home)
   * [Dependency Plugin](https://github.com/inversoft/savant-dependency-plugin/wiki/Home)
-  * [Release Plugin](https://github.com/inversoft/savant-release-plugin/wiki/Home)
+  * [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home)
 * [[Writing Plugins]]
 
 ### Additional resources:

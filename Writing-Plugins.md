@@ -28,12 +28,12 @@ project(group: "com.mycompany", name: "myplugin", version: "0.1.0", license: "Co
   }
 
   dependencies {
-    group(type: "provided") {
+    group(name: "provided") {
       dependency(id: "org.savantbuild:savant-core:0.1.0")
       dependency(id: "org.savantbuild:savant-dependency-management:0.1.0")
       dependency(id: "org.savantbuild:savant-utils:0.1.0")
     }
-    group(type: "test-compile", export: false) {
+    group(name: "test-compile", export: false) {
       dependency(id: "org.testng:testng:6.8.7")
     }
   }

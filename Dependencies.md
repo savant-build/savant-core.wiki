@@ -1,9 +1,9 @@
 Now, let's add some dependencies to the project
 
 ```groovy
-project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
+project(group: "org.example", name: "my-project", version: "1.0", licenses: ["ApacheV2_0"]) {
   dependencies {
-    group(type: "compile") {
+    group(name: "compile") {
       dependency(id: "org.apache.commons:commons-collections:3.1.0")
     }
   }
@@ -13,7 +13,7 @@ project(group: "org.example", name: "my-project", version: "1.0", license: "Apac
 This defines a single compile-time dependency on the Commons Collections library version 3.1.0. This isn't enough information for Savant to download this dependency. You need to tell Savant where to download from. This is done using a workflow definition:
 
 ```groovy
-project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
+project(group: "org.example", name: "my-project", version: "1.0", licenses: ["ApacheV2_0"]) {
   workflow {
     fetch {
       cache()
@@ -25,7 +25,7 @@ project(group: "org.example", name: "my-project", version: "1.0", license: "Apac
   }
 
   dependencies {
-    group(type: "compile") {
+    group(name: "compile") {
       dependency(id: "org.apache.commons:commons-collections:3.1.0")
     }
   }
@@ -37,20 +37,20 @@ This tells Savant to first check the local cache for dependencies. If they aren'
 You can simplify this build file like this:
 
 ```groovy
-project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
+project(group: "org.example", name: "my-project", version: "1.0", licenses: ["ApacheV2_0"]) {
   workflow {
     standard()
   }
 
   dependencies {
-    group(type: "compile") {
+    group(name: "compile") {
       dependency(id: "org.apache.commons:commons-collections:3.1.0")
     }
   }
 }
 ```
 
-The local cache for Savant is stored at **~/.savant/cache.**
+The local cache for Savant is stored at **~/.savant/cache**
 
 We now have given Savant enough information to download the dependency and cache it locally.
 
@@ -61,6 +61,7 @@ Dependency groups are completely free-form. You can name them whatever you want,
 
 * provided - Used during compilation but provided by the container or environment at runtime
 * compile - Used to compile the project
+* compile-optional - Used to compile the project but are not included at runtime because they are optional
 * runtime - Used to execute the project
 * test-compile - Used to compile the project's tests
 * test-runtime - Used to run the project's tests
@@ -71,7 +72,7 @@ You can select which dependency groups are exported when a project is released. 
 
 ```groovy
 dependencies {
-  group(type: "test-compile", export: false) {
+  group(name: "test-compile", export: false) {
     dependency(id: "org.testng:testng:4.8.7")
   }
 }

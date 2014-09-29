@@ -34,7 +34,7 @@ Here are the key documents you can use to start using Savant:
   * [File Plugin](https://github.com/inversoft/savant-file-plugin/wiki/Home)
   * [Dependency Plugin](https://github.com/inversoft/savant-dependency-plugin/wiki/Home)
   * [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home)
-  * [[Writing Plugins]]
+* [[Writing Plugins]]
 
 
 # Additional resources:

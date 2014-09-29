@@ -22,5 +22,5 @@ Savant does deviate from the Semantic Versioning specification in one major way.
 
 # Licenses
 
-Savant also requires that all projects define the license they are using. This is a vital piece of data for many organizations to track and maintain and therefore all artifacts must be publish with license information. Savant handles this process automatically by requiring that all projects declare their license in the Savant build file.
+Savant also requires that all projects define the license(s) they are using. This is a vital piece of data for many organizations to track and maintain and therefore all artifacts must be publish with license information. Savant handles this process automatically by requiring that all projects declare their license(s) in the Savant build file.
 

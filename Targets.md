@@ -1,7 +1,7 @@
 Our Savant build file doesn't do anything yet, so let's add some targets.
 
 ```groovy
-project(group: "org.example", name: "my-project", version: "1.0", license: "Apachev2") {
+project(group: "org.example", name: "my-project", version: "1.0", licenses: ["ApacheV2_0"]) {
   ...
 }
 

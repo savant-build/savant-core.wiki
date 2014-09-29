@@ -77,6 +77,9 @@ Next, determine the domain name that SubVersion will be available on via HTTP an
 Finally, you will need to add a SubVersion hook to your SubVersion repository. This will tell SubVersion to update a working copy each time a commit is made. This is how the files in the SubVersion repository end up in the Savant repository directory. Here is an example **post-commit** hook file that you need to put in the **/var/svn/repository/hooks/post-commit** file.
 
 ```
+#!/bin/bash
+
+svn up /var/savant/repository
 ```
 
 ## Start it all up
