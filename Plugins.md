@@ -1,3 +1,5 @@
+# Savant Plugins
+
 At this point, you should have a functional build file that might include targets, dependencies, and a workflow. However, it doesn't do very much. You could start writing your build using Groovy code directly inside the targets. This would require quite a bit of work though. Instead of writing this code yourself, you can leverage plugins to fill out your build.
 
 We'll assume that your project is a Java project and that you need to compile Java source files. To accomplish this task, we will include the Java plugin and assign it to a variable. This will look like this:

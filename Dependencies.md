@@ -1,3 +1,5 @@
+# Project Dependencies
+
 Now, let's add some dependencies to the project
 
 ```groovy
@@ -55,7 +57,7 @@ The local cache for Savant is stored at **~/.savant/cache**
 We now have given Savant enough information to download the dependency and cache it locally.
 
 
-# Dependency Groups
+## Dependency Groups
 
 Dependency groups are completely free-form. You can name them whatever you want, but Savant and some of its plugins might use specific dependency groups by default. Here are the default groups:
 
@@ -66,7 +68,7 @@ Dependency groups are completely free-form. You can name them whatever you want,
 * test-compile - Used to compile the project's tests
 * test-runtime - Used to run the project's tests
 
-## Exporting
+### Exporting
 
 You can select which dependency groups are exported when a project is released. Non-exported dependency groups will not be know to other projects and are effectively hidden. This is a nice way to keep dependency graphs clean. You can define a dependency group as being non-exported like this:
 
@@ -79,7 +81,7 @@ dependencies {
 ```
 
 
-# Artifact IDs
+## Artifact IDs
 
 Savant uses a shorthand notation for declaring a project's dependencies (or plugins or any other artifact). The form of this notation is:
 
@@ -109,7 +111,7 @@ http://mySavantRepository.mycompany.com/com/mycompany/someproject/4.1.2/second-p
 ```
 
 
-# Workflow Processes
+## Workflow Processes
 
 There are 4 main workflow processes you can use from Savant. Each process has different parameters you can specify to control its behavior:
 

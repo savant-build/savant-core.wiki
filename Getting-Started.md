@@ -1,3 +1,5 @@
+# Getting Started
+
 To get started using Savant, you need to first follow these steps:
 
 * Download the Savant bundle from http://savant.inversoft.org/savant-0.2.0.tar.gz

@@ -1,3 +1,5 @@
+# Variables
+
 Savant provides a couple of variables you can access from the build script. These are:
 
 * SYS - System properties (e.g. -Dfoo=bar)

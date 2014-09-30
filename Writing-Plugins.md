@@ -1,3 +1,5 @@
+# Writing Plugins
+
 Plugins are the best part about Savant. They are simple and quick to write, simple to test, and easy to start using in your project via integration builds. Let's write a simple plugin that makes a file and puts some text in it.
 
 

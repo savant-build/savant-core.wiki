@@ -1,3 +1,5 @@
+# Project Information
+
 Savant build files must be placed at the root of the project and they should be named **build.savant**. Build files will define the project information, dependencies, workflow, and targets.
 
 Let's start out by looking at a simple Savant build file that defines a project. Edit the file build.savant in your IDE or favorite text editor. Put this in your build file.

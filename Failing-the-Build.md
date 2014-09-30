@@ -1,3 +1,5 @@
+# Failing the Build
+
 If you need to fail a build for any reason, you simply call the fail method from your build file (or plugin) like this:
 
 ```groovy

@@ -1,3 +1,5 @@
+# Output
+
 No matter where you are in Savant, you have access to the Output object. This object provides a couple of methods for outputting information from your build script or plugin. The basic methods are:
 
 * debug - Prints out a debug message if the --debug command-line switch is provided

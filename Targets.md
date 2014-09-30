@@ -1,3 +1,5 @@
+# Build Targets
+
 Our Savant build file doesn't do anything yet, so let's add some targets.
 
 ```groovy
