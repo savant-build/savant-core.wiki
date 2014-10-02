@@ -32,6 +32,18 @@ http://savant.inversoft.org/org/savantbuild/savant-maven-bridge/0.2.0/savant-mav
 
 This tool is interactive and will ask you a bunch of questions about each artifact you are importing into your Savant repository. This questions attempt to fill in the gaps between Maven and Savant. Here is a list of some of the major differences between Maven and Savant that this tool fixes:
 
+## Referencing a Private Repository
+
+A private repository will house anything an organization uses but doesn't wish to publish publicly.
+
+```groovy
+workflow {
+  standard() // for the Savant public repo
+  fetch {
+      url(url: "http://example.com/internal/", username: "repo-username", password: "repo-password")
+  }
+}
+```
 ### SemVer
 
 Maven is not SemVer compliant, Savant is. If a Maven artifact has an invalid version, you will need to fix it.
