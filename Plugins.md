@@ -14,7 +14,7 @@ For the Java plugin, you need to define the version of the JDK to compile with (
 
 ```groovy
 java = loadPlugin(id: "org.savantbuild.plugin:java:0.2.0")
-java.settings.version = "1.7"
+java.settings.javaVersion = "1.7"
 ```
 
 Finally, you need to create a special configuration file for the Java plugin that tells Savant the location of the JDK. Create the file ~/.savant/plugins/org.savantbuild.plugin.java.properties and put the full path to the JDK base directory in it like this:
