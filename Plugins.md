@@ -38,8 +38,8 @@ project(group: "org.example", name: "my-project", version: "1.0", licenses: ["Ap
   }
 }
 
-java = loadPlugin(id: "org.savantbuild.plugin:java:0.1.0")
-java.settings.version = "1.7"
+java = loadPlugin(id: "org.savantbuild.plugin:java:0.2.0")
+java.settings.javaVersion = "1.7"
 
 target(name: "clean", description: "Cleans out the build directory") {
   java.clean()
