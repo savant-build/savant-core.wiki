@@ -3,11 +3,14 @@
 Here is an example build file for a typical Java project (this is based on the savant-core project) that is managed in a Git repository:
 
 ```groovy
-savantVersion = "0.1.0"
+savantVersion = "0.2.0"
 
 project(group: "org.savantbuild", name: "savant-core", version: "0.1.0", licenses: ["ApacheV2_0"]) {
   workflow {
     standard()
+    fetch {
+      url(url: "http://example.com/internal/", username: "repo-username", password: "repo-password")
+    }
   }
 
   dependencies {
