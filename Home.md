@@ -14,6 +14,7 @@ Savant is a fully functional build tool written in Java and Groovy that runs on 
 
 Here are the key documents you can use to start using Savant:
 
+* [[Home]]
 * [[Getting Started]]
 * [[Dependency Management]]
   * [[Repositories]]

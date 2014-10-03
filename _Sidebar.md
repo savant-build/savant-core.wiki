@@ -1,5 +1,6 @@
 ### Main Docs
 
+* [[Home]]
 * [[Getting Started]]
 * [[Dependency Management]]
   * [[Repositories]]
