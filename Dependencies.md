@@ -131,4 +131,41 @@ There are 4 main workflow processes you can use from Savant. Each process has di
   * username - (Optional) The username to use when connecting to the SubVersion repository.
   * password - (Optional) The password to use when connecting to the SubVersion repository.
 
+
+## Version Compatibility
+
+Savant uses Semantic Versioning to manage version compatibility for individual artifacts. Here is an example:
+
+* Your project depends on library Foo version **1.0**
+* Your project also depends on library Bar version **2.0**
+* Library Bar depends on library Foo version **1.3**
+
+In this case, Savant needs to determine which version of Foo to include in the classpath at runtime. It can pick either **1.0** or **1.3**. SemVer states that **1.0** is runtime compatible with **1.3**, therefore, Savant will choose to include version **1.3** in the classpath.
+
+### Incompatible Versions
+
+Let's take the case above but change one thing. Instead of depending on version **1.3**, library Bar depends on version **3.2**. In this case, SemVer states that these versions are not runtime compatible. In this case, Savant will fail the build and spit out an error message like this:
+
+```
+The artifact [org.example:Foo] has incompatible versions in your dependencies. The versions are [1.0, 3.2]
+```
+
+In this case, Savant is attempting to prevent your application from failing at runtime due to an incompatible library.
+
+### Skip Compatibility Check
+
+There are plenty of libraries in the world today that don't use SemVer or don't version correctly. Likewise, there are plenty of libraries that correctly use SemVer, but make incompatible changes freely and regularly. In some cases, you don't really have a choice but to use the latest version of a dependency, even though it might be incompatible. And in some cases you know that the versions are compatible, just have bad versions. Savant solves this problem by allowing your project to define a dependency and skip the compatibility check on that dependency. Here is how you accomplish this:
+
+```groovy
+dependencies {
+  group(name: "runtime") {
+    dependency(id: "org.example:Foo:3.2", skipCompatibilityCheck: true)
+  }
+}
+```
+
+By setting the **skipCompatibilityCheck** flag, Savant will not fail the build when the versions of an artifact are incompatible.
+
+This flag is not transitive. This means that projects that depend on your project will need to specify the flag on the dependency as well. This forces each project to make a informed decision about which version of the library they want to use.
+
 [Next, we'll use some plugins in our build file](Plugins)
