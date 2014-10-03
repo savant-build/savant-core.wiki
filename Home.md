@@ -7,7 +7,7 @@ This is the main documentation for the Savant Build system.
 
 Savant is a fully functional build tool written in Java and Groovy that runs on the Java 8 virtual machine. Build files are written in a Groovy DSL. Savant provides a complete dependency management system as well as support for plugins.
 
-[Download version 0.2.1](http://savant.inversoft.org/savant-0.2.1.tar.gz)
+[Download version 0.2.2](http://svn.inversoft.org/savant/org/savantbuild/savant-core/0.2.2/savant-0.2.2.tar.gz)
 
 
 # Main Docs
