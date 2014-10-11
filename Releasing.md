@@ -28,7 +28,7 @@ project(...) {
 }
 ```
 
-This workflow instructs Savant to publish the project's artifacts to the SubVersion repository located at **http://svn.mycompany.com/savant-repository**.
+This workflow instructs Savant to publish the project's artifacts to the Subversion repository located at **http://svn.mycompany.com/savant-repository**.
 
 ## Release Git Plugin
 

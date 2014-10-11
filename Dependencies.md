@@ -126,10 +126,10 @@ There are 4 main workflow processes you can use from Savant. Each process has di
   * location - (Required) The location on the server server to fetch from (i.e. /home/foobar/artifacts)
   * username - (Required) The username to use when connecting to the server via SCP.
   * password - (Optional) The password to use when connecting to the server via SCP. If this is not specified, then Savant will attempt to use public/private keys for authentication.
-* svn - Fetches and publishes dependencies (or artifacts) from a SubVersion repository
-  * repository - (Required) The SubVersion repository URL to fetch from (i.e. http://foo.example.com/svn)
-  * username - (Optional) The username to use when connecting to the SubVersion repository.
-  * password - (Optional) The password to use when connecting to the SubVersion repository.
+* svn - Fetches and publishes dependencies (or artifacts) from a Subversion repository
+  * repository - (Required) The Subversion repository URL to fetch from (i.e. http://foo.example.com/svn)
+  * username - (Optional) The username to use when connecting to the Subversion repository.
+  * password - (Optional) The password to use when connecting to the Subversion repository.
 
 
 ## Version Compatibility

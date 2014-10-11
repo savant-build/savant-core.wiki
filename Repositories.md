@@ -177,10 +177,10 @@ Additionally, some licenses require license text. For these licenses, you must p
 
 ## Build your Own Repository
 
-You can build your own repository to use with Savant. The way that the Inversoft repository is setup is via Apache and SubVersion. Using SubVersion has a lot of advantages over SCP or Git. The main advantages are:
+You can build your own repository to use with Savant. The way that the Inversoft repository is setup is via Apache and Subversion. Using Subversion has a lot of advantages over SCP or Git. The main advantages are:
 
-* Artifacts are backed up and new repositories can be created quickly from the SubVersion repository. If something happens to the server or the directory that stores your Savant repository, it can be recreated from the SubVersion repository.
-* SubVersion allows for single files to be added to a repository without the need to checkout the entire repository. When you release a project, this allows your project artifacts to be publish to the SubVersion repository quickly.
+* Artifacts are backed up and new repositories can be created quickly from the Subversion repository. If something happens to the server or the directory that stores your Savant repository, it can be recreated from the Subversion repository.
+* Subversion allows for single files to be added to a repository without the need to checkout the entire repository. When you release a project, this allows your project artifacts to be publish to the Subversion repository quickly.
 
 Here is how to setup a custom repository using these two systems.
 
@@ -227,9 +227,9 @@ Finally, enable your new Apache site like this:
 $ sudo a2ensite savant.mycompany.com
 ```
 
-### Install SubVersion
+### Install Subversion
 
-Install SubVersion on your repository server and configure it to work through Apache using webdav like this:
+Install Subversion on your repository server and configure it to work through Apache using webdav like this:
 
 ```
 $ sudo apt-get install subversion
@@ -237,17 +237,17 @@ $ sudo apt-get install libapache-webdav
 $ sudo apt-get install libapache-subversion
 ```
 
-### Initialize SubVersion
+### Initialize Subversion
 
-Create a SubVersion repository that will hold your Savant repository. You can place this anywhere on the server that you want. A good spot is usually **/var/svn**. To setup a SubVersion repository execute this command:
+Create a Subversion repository that will hold your Savant repository. You can place this anywhere on the server that you want. A good spot is usually **/var/svn**. To setup a Subversion repository execute this command:
 
 ```
 $ sudo svnadmin create /var/svn/svn.mycompany.com/repository
 ```
 
-### Configure SubVersion
+### Configure Subversion
 
-Next, determine the domain name that SubVersion will be available on via HTTP and create an Apache configuration file for SubVersion in a file named after you domain name, like **/etc/apache2/sites-available/svn.mycompany.com.conf**. Finally, edit the file and configure SubVersion. Here is an example SubVersion configuration file:
+Next, determine the domain name that Subversion will be available on via HTTP and create an Apache configuration file for Subversion in a file named after you domain name, like **/etc/apache2/sites-available/svn.mycompany.com.conf**. Finally, edit the file and configure Subversion. Here is an example Subversion configuration file:
 
 ```xml
 <VirtualHost *:80>
@@ -278,13 +278,13 @@ Next, determine the domain name that SubVersion will be available on via HTTP an
 </VirtualHost>
 ```
 
-You will need to create the **htpasswd** file that contains the credentials for your private SubVersion repository. To do this, execute this command with the username and password you want to add:
+You will need to create the **htpasswd** file that contains the credentials for your private Subversion repository. To do this, execute this command with the username and password you want to add:
 
 ```shell
 $ htpasswd -b /var/svn/svn.mycompany.com/repository.auth <username> <password>
 ```
 
-### Check-out the SubVersion Repository
+### Check-out the Subversion Repository
 
 Make sure that you create the Savant repository www document root directory we configured above like this:
 
@@ -292,7 +292,7 @@ Make sure that you create the Savant repository www document root directory we c
 $ mkdir /var/savant/savant.mycompany.com
 ```
 
-Next, checkout the SubVersion repository to this directory like this:
+Next, checkout the Subversion repository to this directory like this:
 
 ```shell
 $ cd /var/savant/savant.mycompany.com
@@ -300,11 +300,11 @@ $ svn co file:///var/svn/svn.mycompany.com/repository repository
 $ chown -R www-data:www-data repository
 ```
 
-The most important parts here are that you are checking out the SubVersion repository using a **file:///** URL. This will ensure that you don't have to battle with passwords and authentication since the repository is on the local server. Also, you MUST change the ownership of this directory to the user that is running Apache. On many Linux distros this user is named www-data.
+The most important parts here are that you are checking out the Subversion repository using a **file:///** URL. This will ensure that you don't have to battle with passwords and authentication since the repository is on the local server. Also, you MUST change the ownership of this directory to the user that is running Apache. On many Linux distros this user is named www-data.
 
-### SubVersion Hook
+### Subversion Hook
 
-Finally, you will need to add a SubVersion hook to your SubVersion repository. This will tell SubVersion to update a working copy each time a commit is made. This is how the files in the SubVersion repository end up in the Savant repository directory. Here is an example **post-commit** hook file that you need to put in the **/var/svn/svn.mycompany.com/repository/hooks/post-commit** file.
+Finally, you will need to add a Subversion hook to your Subversion repository. This will tell Subversion to update a working copy each time a commit is made. This is how the files in the Subversion repository end up in the Savant repository directory. Here is an example **post-commit** hook file that you need to put in the **/var/svn/svn.mycompany.com/repository/hooks/post-commit** file.
 
 ```
 #!/bin/bash
