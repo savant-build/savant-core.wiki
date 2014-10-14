@@ -22,6 +22,7 @@
   * [Java Plugin](https://github.com/inversoft/savant-java-plugin/wiki/Home)
   * [Java TestNG Plugin](https://github.com/inversoft/savant-java-testng-plugin/wiki/Home)
   * [Release Git Plugin](https://github.com/inversoft/savant-release-git-plugin/wiki/Home)
+  * [Spock Plugin](https://github.com/inversoft/savant-spock-plugin/wiki/Home)
   * [Tomcat Plugin](https://github.com/inversoft/savant-tomcat-plugin/wiki/Home)
   * [Webapp Plugin](https://github.com/inversoft/savant-webapp-plugin/wiki/Home)
 * [[Writing Plugins]]
