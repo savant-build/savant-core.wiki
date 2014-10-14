@@ -77,7 +77,7 @@ java.settings.javaVersion = “1.8”
 Now that we have told the plugin we want to use Java version 1.8, we'll need to tell Savant the location of JDK 1.8 on our computer.
 Forcing this configuration file to be in the users home directory allows you to have Java in different locations on different computers.
 
-We need to create the file ~/.savant/plugins/org.savantbuild.plugin.java.properties and add this configuration:
+We need to create the file `~/.savant/plugins/org.savantbuild.plugin.java.properties` and add this configuration:
 
 ```groovy
 1.8=/Library/Java/JavaVirtualMachines/jdk1.8.0.jdk/Contents/Home
