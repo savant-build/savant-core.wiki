@@ -3,11 +3,11 @@
 To get started using Savant, you need to first follow these steps:
 
 * Download the Savant bundle from Inversoft
-** [savant-0.3.0.tar.gz](http://svn.inversoft.org/org/savantbuild/savant-core/0.3.0/savant-0.3.0.tar.gz)
+  * [savant-0.3.0.tar.gz](http://svn.inversoft.org/org/savantbuild/savant-core/0.3.0/savant-0.3.0.tar.gz)
 * Extract this bundle somewhere on disk
 * Put the **bin** directory from the bundle in the your PATH
 * Download and install JDK 8 (Savant requires JDK 8 to run but you can compile your project with any version of the JDK.
-** JDK 1.0, 1.1, 1.2, 1.3, 1.4, 5, 6, 7 or 8)
+  * JDK 1.0, 1.1, 1.2, 1.3, 1.4, 5, 6, 7 or 8)
 * Make sure the JDK 8 java executable is also in your PATH
 
 Now you should be able to invoke Savant like this:
