@@ -18,6 +18,7 @@ Here are the key documents you can use to start using Savant:
 
 * [[Home]]
 * [[Getting Started]]
+ * [Quick Start - Build Files](https://github.com/inversoft/savant-core/wiki/QuickStart-Build-Files)
 * [[Dependency Management]]
   * [[Repositories]]
 * Build Files ([[Full Example]])
