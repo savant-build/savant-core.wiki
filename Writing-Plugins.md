@@ -19,6 +19,15 @@ project
    |
 ```
 
+## Groovy Version
+
+One thing to note is that Savant currently uses Groovy version **2.2.1**. This means that if you are building a plugin you MUST use this version of Groovy. The configuration in the Groovy plugin configuration file *~/.savant/plugins/org.savanbuild.plugin.groovy.properties* must be set like this:
+
+```properties
+2.2=some-path-to-groovy-2.2.1
+```
+
+
 ## Plugin Build File
 
 Next, we need to add a Savant build file to our plugin. This build file goes in the root directory and is named **build.savant**. Here are the contents of a typical Groovy plugin's build script:
@@ -31,9 +40,9 @@ project(group: "com.mycompany", name: "myplugin", version: "0.1.0", license: "Co
 
   dependencies {
     group(name: "provided") {
-      dependency(id: "org.savantbuild:savant-core:0.1.0")
-      dependency(id: "org.savantbuild:savant-dependency-management:0.1.0")
-      dependency(id: "org.savantbuild:savant-utils:0.1.0")
+      dependency(id: "org.savantbuild:savant-core:0.3.0")
+      dependency(id: "org.savantbuild:savant-dependency-management:0.3.0")
+      dependency(id: "org.savantbuild:savant-utils:0.3.0")
     }
     group(name: "test-compile", export: false) {
       dependency(id: "org.testng:testng:6.8.7")
@@ -46,10 +55,10 @@ project(group: "com.mycompany", name: "myplugin", version: "0.1.0", license: "Co
 }
 
 // Plugins
-dependency = loadPlugin(id: "org.savantbuild.plugin:dependency:0.1.0")
-groovy = loadPlugin(id: "org.savantbuild.plugin:groovy:0.1.0")
-groovyTestNG = loadPlugin(id: "org.savantbuild.plugin:groovy-testng:0.1.0")
-release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.1.0")
+dependency = loadPlugin(id: "org.savantbuild.plugin:dependency:0.3.0")
+groovy = loadPlugin(id: "org.savantbuild.plugin:groovy:0.3.0")
+groovyTestNG = loadPlugin(id: "org.savantbuild.plugin:groovy-testng:0.3.0")
+release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.3.0")
 
 // Plugin settings
 groovy.settings.groovyVersion = "2.2"
@@ -215,4 +224,10 @@ Next, go to another project and add this code to its build.savant file:
 myPlugin = loadPlugin("com.mycompany:myplugin:0.1.0-{integration}")
 ```
 
-You can now use the plugin from any project build file.
+You can now use the plugin from any project build file like this:
+
+```groovy
+target(name: "my-target") {
+  myPlugin.createFile()
+}
+```
