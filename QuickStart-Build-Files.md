@@ -1,7 +1,9 @@
 In this quick start guide to Savant build files we’ll cover how to define build dependencies and build targets.
 
 
-1. First, let’s set up a simple build file for a new project called _HelloWorld_. Here is how we define this project and its version:
+##### 1. First, let’s set up a simple build file for a new project called _HelloWorld_.
+
+Here is how we define this project and its version:
 
 ```groovy
 project(group: “org.inversoft.savant.example”, name: “HelloWorld”, version: “1.0”, licenses: [“ApacheV2_0”]) {
@@ -13,7 +15,9 @@ A project definition needs a group, name, version and a license. You can ignore 
 The group name is usually a reverse DNS name (notice that the org is first not last) that identifies the owners of the project. The name is the project’s formal name and the version is the project’s [Semantic Version](http://semver.org/).
 
 
-2. Next we can define the other libraries and frameworks that our project depends on. We place the dependencies inside the project definition and break them into groups. It looks like this:
+##### 2. Next we can define the other libraries and frameworks that our project depends on.
+
+We place the dependencies inside the project definition and break them into groups. It looks like this:
 
 ```groovy
 project(group: “org.inversoft.savant.example”, name: “HelloWorld”, version: “1.0”, licenses: [“ApacheV2_0”]) {
@@ -51,7 +55,7 @@ However, there are a few standard names that are used by Savant plugins. These a
 | test-runtime | Used to run the tests |
 
 
-3. Next, let’s add some build targets to our project.
+##### 3. Next, let’s add some build targets to our project.
 
 The first target we need to add is a compile target that will compile all of our source code. Compiling everything is not a trivial task. Because Savant uses a Groovy DSL, you could simply write all of the Groovy code needed to compile your code. Writing this much code would be tedious. For common tasks such as compiling, Savant uses plugins to provide reusable features. In this case, we will use the Java plugin since our project is a Java project.
 
@@ -68,7 +72,7 @@ This directive loads the Java plugin version 0.2.0 and the plugin reference is a
 java.settings.javaVersion = “1.8”
 ```
 
-4. Next, we need to create a configuration file for the Java plugin.
+##### 4. Next, we need to create a configuration file for the Java plugin.
 
 Now that we have told the plugin we want to use Java version 1.8, we'll need to tell Savant the location of JDK 1.8 on our computer.
 Forcing this configuration file to be in the users home directory allows you to have Java in different locations on different computers.
@@ -81,7 +85,9 @@ We need to create the file ~/.savant/plugins/org.savantbuild.plugin.java.propert
 
 This tells Savant where JDK 1.8 lives on my computer. The path to the JDK may be different on your computer.
 
-5. Now that the Java plugin is configured to use JDK 1.8, we can use it in our build target like this:
+##### 5. Now that the Java plugin is configured to use JDK 1.8.
+
+We can use it in our build target like this:
 
 ```groovy
 target(name: “compile”, description: “Compiles everything”) {
@@ -91,7 +97,9 @@ target(name: “compile”, description: “Compiles everything”) {
 
 This will tell Savant that we have a build target named _compile_ and that it will execute the Java plugin’s compile() method. This method on the Java plugin executes the javac command using the path we configured above. It will include the dependencies we configured in our build file on the classpath when executing the javac command.
 
-6. Finally, we can execute our build from the command line like this:
+##### 6. Finally, we can execute our build from the command line.
+
+Execute the build like this:
 
 ```bash
 $ sb compile
