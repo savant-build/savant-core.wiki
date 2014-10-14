@@ -23,4 +23,7 @@ $ sb
 Build file [build.savant] is missing or not readable.
 ```
 
+The following are brief guides to Savant concepts. For full documentation see links in the side bar.
+  * [Build Files](https://github.com/inversoft/savant-core/wiki/QuickStart-Build-Files)
+
 You can learn more about creating your project build files on the [[Project Information]] wiki page.
