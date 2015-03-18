@@ -11,8 +11,6 @@ First, we need to create the project layout. You don't need to conform to this l
 project
    |- src/main/groovy                          <- Your Groovy plugin code will go here
    |
-   |- src/main/resources/META-INF/MANIFEST.MF  <- Your plugin will need a MANIFEST file that defines the Plugin class
-   |
    |- src/test/groovy                          <- Your Groovy unit tests will go here
    |
    |- build.savant                             <- Your plugins's Savant build file
@@ -63,6 +61,9 @@ release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.3.0")
 // Plugin settings
 groovy.settings.groovyVersion = "2.2"
 groovy.settings.javaVersion = "1.8"
+groovy.settings.jarManifest = [
+    "Savant-Plugin-Class": "com.mycompany.MyPlugin"
+  ]
 groovyTestNG.settings.groovyVersion = "2.2"
 groovyTestNG.settings.javaVersion = "1.8"
 
@@ -209,6 +210,18 @@ Now we can run the tests by executing Savant from the project like this:
 ```
 $ sb test
 ```
+
+## Manifest entry
+
+You might have noticed that in our **build.savant** file we added these lines of configuration:
+
+```groovy
+groovy.settings.jarManifest = [
+    "Savant-Plugin-Class": "com.mycompany.MyPlugin"
+  ]
+```
+
+Savant uses the entry named **Savant-Plugin-Class** in the MANIFEST.MF file to load the plugin. You'll need to set this to point to your plugin class.
 
 ## Integrating
 
