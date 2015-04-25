@@ -38,9 +38,9 @@ project(group: "com.mycompany", name: "myplugin", version: "0.1.0", license: "Co
 
   dependencies {
     group(name: "provided") {
-      dependency(id: "org.savantbuild:savant-core:0.3.0")
-      dependency(id: "org.savantbuild:savant-dependency-management:0.3.0")
-      dependency(id: "org.savantbuild:savant-utils:0.3.0")
+      dependency(id: "org.savantbuild:savant-core:0.4.4")
+      dependency(id: "org.savantbuild:savant-dependency-management:0.4.4")
+      dependency(id: "org.savantbuild:savant-utils:0.4.4")
     }
     group(name: "test-compile", export: false) {
       dependency(id: "org.testng:testng:6.8.7")
@@ -53,10 +53,10 @@ project(group: "com.mycompany", name: "myplugin", version: "0.1.0", license: "Co
 }
 
 // Plugins
-dependency = loadPlugin(id: "org.savantbuild.plugin:dependency:0.3.0")
-groovy = loadPlugin(id: "org.savantbuild.plugin:groovy:0.3.0")
-groovyTestNG = loadPlugin(id: "org.savantbuild.plugin:groovy-testng:0.3.0")
-release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.3.0")
+dependency = loadPlugin(id: "org.savantbuild.plugin:dependency:0.4.4")
+groovy = loadPlugin(id: "org.savantbuild.plugin:groovy:0.4.4")
+groovyTestNG = loadPlugin(id: "org.savantbuild.plugin:groovy-testng:0.4.4")
+release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.4.4")
 
 // Plugin settings
 groovy.settings.groovyVersion = "2.2"
