@@ -219,7 +219,8 @@ Usually, Apache requires site files be created in the **/etc/apache2/sites-avail
   LogLevel warn
 
   CustomLog ${APACHE_LOG_DIR}/access.log combined
-</VirtualHost>```
+</VirtualHost>
+```
 
 Finally, enable your new Apache site like this:
 
