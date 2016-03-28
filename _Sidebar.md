@@ -31,3 +31,4 @@
 ### Additional resources:
 
 * [Dependency Management Library](https://github.com/inversoft/savant-dependency-management/wiki/Home)
+* [Javadoc](http://www.inversoft.org/savant-core/)

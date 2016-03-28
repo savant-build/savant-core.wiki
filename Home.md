@@ -1,7 +1,5 @@
 This is the main documentation for the Savant Build system.
 
-**Pre-Release Notice**: Please note that Savant is currently in a pre-release state. If you are expecting a build system with thousands of plugins, Savant is not it - YET.
-
 
 # Overview
 
@@ -49,6 +47,7 @@ Here are the key documents you can use to start using Savant:
 # Additional resources:
 
 * [Dependency Management Library](https://github.com/inversoft/savant-dependency-management/wiki/Home)
+* [Javadoc](http://www.inversoft.org/savant-core/)
 
 
 # Bugs and Feature Suggestions
